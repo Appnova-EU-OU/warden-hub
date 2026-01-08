@@ -28,7 +28,7 @@
     "author": "warden-team",
     "description": "Tests system resilience against faults and drift.",
     "category": "Reliability",
-    "tier": "optional",
+    "tier": "core",
     "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
     "path": "frames/resilience"
   },
@@ -39,7 +39,7 @@
     "author": "warden-team",
     "description": "Generates random inputs to find edge cases.",
     "category": "Security",
-    "tier": "optional",
+    "tier": "core",
     "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
     "path": "frames/fuzz"
   },
@@ -50,7 +50,7 @@
     "author": "warden-team",
     "description": "Finds unused functions and dead code.",
     "category": "Maintenance",
-    "tier": "optional",
+    "tier": "core",
     "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
     "path": "frames/orphan"
   },
@@ -72,7 +72,7 @@
     "author": "warden-team",
     "description": "Load tests system limits.",
     "category": "Performance",
-    "tier": "optional",
+    "tier": "core",
     "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
     "path": "frames/stress"
   }
