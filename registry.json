@@ -1,0 +1,79 @@
+[
+  {
+    "id": "architectural",
+    "name": "Architectural Consistency",
+    "version": "1.0.0",
+    "author": "warden-team",
+    "description": "Validates project structure, naming conventions, and SOLID principles.",
+    "category": "Architecture",
+    "tier": "core",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/architectural"
+  },
+  {
+    "id": "security",
+    "name": "Security Hardening",
+    "version": "1.2.0",
+    "author": "warden-team",
+    "description": "Scans for secret leaks, insecure patterns, and OWASP violations.",
+    "category": "Security",
+    "tier": "core",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/security"
+  },
+  {
+    "id": "resilience",
+    "name": "Chaos & Resilience",
+    "version": "1.0.0",
+    "author": "warden-team",
+    "description": "Tests system resilience against faults and drift.",
+    "category": "Reliability",
+    "tier": "optional",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/resilience"
+  },
+  {
+    "id": "fuzz",
+    "name": "Fuzz Testing",
+    "version": "1.0.0",
+    "author": "warden-team",
+    "description": "Generates random inputs to find edge cases.",
+    "category": "Security",
+    "tier": "optional",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/fuzz"
+  },
+  {
+    "id": "orphan",
+    "name": "Orphan Code Detector",
+    "version": "1.0.0",
+    "author": "warden-team",
+    "description": "Finds unused functions and dead code.",
+    "category": "Maintenance",
+    "tier": "optional",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/orphan"
+  },
+  {
+    "id": "env-security",
+    "name": "Environment Security",
+    "version": "1.0.0",
+    "author": "warden-team",
+    "description": "Checks for insecure environment variable configurations.",
+    "category": "Security",
+    "tier": "optional",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/env-security"
+  },
+  {
+    "id": "stress",
+    "name": "Stress Testing",
+    "version": "1.0.0",
+    "author": "warden-team",
+    "description": "Load tests system limits.",
+    "category": "Performance",
+    "tier": "optional",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/stress"
+  }
+]
