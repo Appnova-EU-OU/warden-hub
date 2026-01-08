@@ -86,5 +86,38 @@
     "tier": "core",
     "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
     "path": "frames/property"
+  },
+  {
+    "id": "config",
+    "name": "Config Validation",
+    "version": "1.0.0",
+    "author": "Warden Team",
+    "description": "Validates .warden/config.yaml for invalid frame IDs and configuration issues.",
+    "category": "Configuration",
+    "tier": "core",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/config"
+  },
+  {
+    "id": "gitchanges",
+    "name": "Git Changes Analysis",
+    "version": "1.0.0",
+    "author": "Warden Team",
+    "description": "Validates only changed lines in git diff (for CI/CD and PR checks).",
+    "category": "Global",
+    "tier": "core",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/gitchanges"
+  },
+  {
+    "id": "project_architecture",
+    "name": "Project Architecture Analysis",
+    "version": "1.0.0",
+    "author": "Warden Team",
+    "description": "Validates project-level architectural patterns and module organization.",
+    "category": "Architecture",
+    "tier": "core",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/project_architecture"
   }
 ]
