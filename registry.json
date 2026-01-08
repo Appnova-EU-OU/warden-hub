@@ -75,5 +75,16 @@
     "tier": "core",
     "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
     "path": "frames/stress"
+  },
+  {
+    "id": "property",
+    "name": "Property Testing",
+    "version": "1.0.0",
+    "author": "Warden Team",
+    "description": "Validates business logic, invariants, and preconditions.",
+    "category": "Quality",
+    "tier": "core",
+    "git": "https://github.com/Appnova-EU-OU/warden-hub.git",
+    "path": "frames/property"
   }
 ]
